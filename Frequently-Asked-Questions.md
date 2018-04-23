@@ -8,16 +8,19 @@ If you have this error, please follow the instructions below.
 
 ### Linux
 
-1. Exit any open wallet (Electra Desktop and/or Electra-qt)
-2. Open the File Manager and go to `/home/YOUR_USERNAME/.Electra`
+1. Exit any open wallet (_Electra Desktop_ and/or _Electra-qt_).
+2. Open the File Manager and go to `/home/YOUR_USERNAME/.Electra`.
 3. Delete everything **BUT** keep the `peers.dat` and `wallet.dat` files.
 4. Start the Electra Desktop wallet again. The blockchain will be fully re-downloaded. This may take up to 12h.
 5. Never use the legacy wallet (_Electra-qt_) again if you crossed this error.
 
 ### MacOS
 
-1. Exit any open wallet (Electra Desktop and/or Electra-qt)
-2. 
+1. Exit any open wallet (_Electra Desktop_ and/or _Electra-qt_).
+2. Open the Finder and go to ``
+3. Delete everything **BUT** keep the `peers.dat` and `wallet.dat` files.
+4. Start the Electra Desktop wallet again. The blockchain will be fully re-downloaded. This may take up to 12h.
+5. Never use the legacy wallet (_Electra-qt_) again if you crossed this error.
 
 ### Windows
 
