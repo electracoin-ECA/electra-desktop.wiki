@@ -1,4 +1,4 @@
-- [I have a "JavaScript error" right when I start Electra Desktop](#i-have-a-javascript-error-right-when-i-start-electra-desktop.)
+- [I have a "JavaScript error" right when I start Electra Desktop.](#i-have-a-javascript-error-right-when-i-start-electra-desktop)
 
 ## I have a JavaScript error right when I start Electra Desktop
 
