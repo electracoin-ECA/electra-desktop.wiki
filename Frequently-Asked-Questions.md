@@ -1,5 +1,5 @@
 - [I have a "JavaScript error" right when I start Electra Desktop.](#i-have-a-javascript-error-right-when-i-start-electra-desktop)
-- [I received ECAs on an address I own but it doesn't show up in Electra Desktop.]()
+- [I received ECAs on an address I own but it doesn't show up in Electra Desktop.](#i-received-ecas-on-an-address-i-own-but-it-doesnt-show-up-in-electra-desktop)
 
 ## I have a JavaScript error right when I start Electra Desktop
 
