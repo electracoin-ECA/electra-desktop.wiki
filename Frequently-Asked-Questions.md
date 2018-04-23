@@ -1,4 +1,6 @@
-- [I have a JavaScript error right when I start the wallet](#test)
+# Frequently Asked Questions
+
+- [I have a JavaScript error right when I start the wallet](#i-have-a-javascript-error-right-when-i-start-the-wallet)
 
 ## I have a JavaScript error right when I start the wallet
 
