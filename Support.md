@@ -1,0 +1,25 @@
+- [I have a JavaScript error right when I start the wallet](#test)
+
+## I have a JavaScript error right when I start the wallet
+
+If you have this error, please follow the instructions below.
+
+![](https://image.ibb.co/cZnBKH/635a06d7f9fe3cdc4bc44ab3c48efabf_png.jpg)
+
+### Linux
+
+1. Exit any open wallet (Electra Desktop and/or Electra-qt)
+2. 
+
+### MacOS
+
+1. Exit any open wallet (Electra Desktop and/or Electra-qt)
+2. 
+
+### Windows
+
+1. Exit any open wallet (_Electra Desktop_ and/or _Electra-qt_)
+2. Open a file explorer and go to `C:\Users\%USERNAME%\AppData\Roaming\Electra`
+3. Delete everything **BUT** keep the `peers.dat` and `wallet.dat` files.
+4. Start the Electra Desktop wallet again. The blockchain will be fully re-downloaded. This may take up to 12h.
+5. Never use the legacy wallet (_Electra-qt_) again if you crossed this situation.
