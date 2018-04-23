@@ -17,7 +17,7 @@ If you have this error, please follow the instructions below.
 ### MacOS
 
 1. Exit any open wallet (_Electra Desktop_ and/or _Electra-qt_).
-2. Open the Finder and go to ``
+2. Open the Finder and go to `/Users/YOUR_USERNAME/Library/Application Support/Electra` (*⌘⇧G* or _Go > Go to Folder..._)
 3. Delete everything **BUT** keep the `peers.dat` and `wallet.dat` files.
 4. Start the Electra Desktop wallet again.<br>The blockchain will be fully re-downloaded, which may take up to 12h.
 5. Never use the legacy wallet (_Electra-qt_) again if you crossed this error.
