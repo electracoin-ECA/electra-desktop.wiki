@@ -1,6 +1,6 @@
-- [I have a "JavaScript error" right when I start the wallet](#i-have-a-javascript-error-right-when-i-start-the-wallet)
+- [I have a "JavaScript error" right when I start Electra Desktop](#i-have-a-javascript-error-right-when-i-start-electra-desktop.)
 
-## I have a JavaScript error right when I start the wallet
+## I have a JavaScript error right when I start Electra Desktop
 
 If you have this error, please follow the instructions below.
 
